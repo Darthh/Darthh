@@ -28,7 +28,7 @@
 ## Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,rust,lua&theme=dark" alt="TypeScript, JavaScript, Python, Java, Rust, and Lua" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,java,lua&theme=dark" alt="TypeScript, JavaScript, Python, C++, Java, and Lua" />
 </p>
 
 ## Frameworks & Libraries
