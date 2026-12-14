@@ -13,15 +13,15 @@
 
 ### Building software where AI, markets, and data meet.
 
-<a href="https://feargreedflow.com"><img src="assets/feargreedflow-logo.png" width="28" height="28" alt="Feargreedflow FG logo" /></a> <a href="https://feargreedflow.com"><img src="https://img.shields.io/badge/Feargreedflow.com-111827?style=for-the-badge" alt="Feargreedflow.com" /></a>
+<a href="https://feargreedflow.com"><img src="assets/feargreedflow-logo.png" width="28" height="28" alt="Feargreedflow FG logo" /></a> <a href="https://feargreedflow.com"><img src="https://img.shields.io/badge/Feargreedflow-111827?style=for-the-badge" alt="Feargreedflow" /></a>
 <a href="https://darthh.github.io/kestrel-autonomy/live/"><img src="assets/kestrel-autonomy-badge.svg" alt="Kestrel Autonomy" /></a>
-<a href="https://lunaterminal.com"><img src="assets/luna-terminal-badge.svg" alt="LunaTerminal.com" /></a>
+<a href="https://lunaterminal.com"><img src="assets/luna-terminal-badge.svg" alt="LunaTerminal" /></a>
 
 </div>
 
 ## About me
 
-- 🤖 Focused on AI, Finance, Drone sims, and Quant algos.
+- 🤖 Focused on AI, Finance, Drone sims, Quant algos, and Roblox development.
 - 📈 Building tools for AI Agents, Defense, and Financial research
 - ⚡ Currently sharpening my systems, cloud, and machine-learning skills
 
