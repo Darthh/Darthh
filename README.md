@@ -12,7 +12,7 @@
 # Hi, I'm Darthh/Patrick👋
 
 <a href="https://feargreedflow.com"><img src="assets/feargreedflow-logo.png" width="28" height="28" alt="Feargreedflow FG logo" /></a> <a href="https://feargreedflow.com"><img src="https://img.shields.io/badge/Feargreedflow-111827?style=for-the-badge" alt="Feargreedflow" /></a>
-<a href="https://darthh.github.io/kestrel-autonomy/live/"><img src="assets/kestrel-badge.svg" alt="Kestrel Autonomy" /></a>
+<a href="https://kestrel-autonomy.com/"><img src="assets/kestrel-badge.svg" alt="Kestrel Autonomy" /></a>
 <a href="https://lunaterminal.com"><img src="assets/luna-badge.svg" alt="LunaTerminal" /></a>
 <a href="https://patrickvaldivia.com"><img src="assets/portfolio-badge.svg" alt="My Portfolio" /></a>
 
