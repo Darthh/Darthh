@@ -33,7 +33,7 @@
 ## Frameworks & Libraries
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,tensorflow,tailwind&theme=dark" alt="React, Node.js, TensorFlow, and Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tensorflow,tailwind,ros&theme=dark" alt="React, Next.js, Node.js, TensorFlow, Tailwind CSS, and ROS" />
 </p>
 
 ## Tools & Platforms
