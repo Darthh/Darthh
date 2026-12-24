@@ -40,5 +40,4 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,docker,terraform,aws,vscode,obsidian&theme=dark" alt="Git, GitHub, Docker, Terraform, AWS, VS Code, and Obsidian" />
-  <a href="https://ollama.com/" title="Ollama"><img src="https://ollama.com/public/icon-48x48.png" width="48" height="48" alt="Ollama" /></a>
 </p>
